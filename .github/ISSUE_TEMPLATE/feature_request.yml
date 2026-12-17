@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest a change to Plopp. For open questions, use Discussions.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What do you want to do, and what stops you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposal
+      description: How should Plopp help?
+    validations:
+      required: true

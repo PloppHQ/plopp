@@ -1,0 +1,47 @@
+name: Bug report
+description: Plopp, the CLI or the SDK does something wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. A security problem does not go here: see [SECURITY.md](https://github.com/PloppHQ/plopp/blob/main/SECURITY.md).
+  - type: input
+    id: plopp-version
+    attributes:
+      label: Plopp version
+      description: Plopp → About Plopp, or `plopp --version` for the CLI.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "macOS 26.1, Apple silicon"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What did you do? If an app is part of the problem, attach a small `.plppx` that shows it (zip it first).
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Error messages, screenshots. Remove tokens and private paths first.
+    validations:
+      required: true
