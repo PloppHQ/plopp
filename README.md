@@ -12,7 +12,7 @@ Plopp is free. It runs on macOS 14 or later, on Apple silicon and Intel Macs. We
 | [PloppHQ/skills](https://github.com/PloppHQ/skills) | the agent skill |
 | [PloppHQ/homebrew-tap](https://github.com/PloppHQ/homebrew-tap) | the Homebrew formula of the tool |
 
-> **Status:** in development. There is no public release yet. The install commands work from version 1.0.0 on.
+> **Status:** public preview (0.9.x), to try Plopp before version 1.0.0. It can still have bugs. Until 1.0.0, get the command line tool with Homebrew or use the copy in the app: `curl -fsSL https://plopp.app/install | sh` works from 1.0.0 on.
 
 ## What an app is
 
