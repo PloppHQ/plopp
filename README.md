@@ -1,6 +1,6 @@
 # Plopp
 
-The open-source Mac app for the HTML apps your AI agent builds. Website: [plopp.app](https://plopp.app)
+The free Mac app for the HTML apps your AI agent builds. Website: [plopp.app](https://plopp.app)
 
 > **Status: in development.** There is no public release yet. Watch this repository to see when the first release is out.
 
@@ -34,4 +34,4 @@ macOS 14 or later, Apple silicon and Intel.
 
 ## Licence
 
-[Apache-2.0](LICENSE). A [Digitalheld](https://digitalheld.ai) product.
+Plopp is free to use, for private and for work use. It is not open source; this repository has no source code. The licence comes with the app. A [Digitalheld](https://digitalheld.ai) product.
