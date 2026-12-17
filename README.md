@@ -34,4 +34,4 @@ macOS 14 or later, Apple silicon and Intel.
 
 ## Licence
 
-Plopp is free to use, for private and for work use. It is not open source; this repository has no source code. The licence comes with the app. A [Digitalheld](https://digitalheld.ai) product.
+Plopp is free to use, for private and for work use. The licence comes with the app. A [Digitalheld](https://digitalheld.ai) product.
